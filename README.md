@@ -1,5 +1,7 @@
 # nagy-bio
 
+*Built September 2026*
+
 My personal page: education, internships, final project, personal projects, skills and hobbies, on one page.
 
 **Live:** https://nagy354.github.io/nagy-bio/
