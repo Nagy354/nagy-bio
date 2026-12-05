@@ -100,7 +100,13 @@
   .divider {
     position: relative;
     height: 1px;
-    background: var(--paper-line);
+    /* the gap in the middle is transparent, so the cursor drawing
+       behind the page shows through instead of being covered */
+    background: linear-gradient(to right,
+      var(--paper-line) calc(50% - 1.1rem),
+      transparent calc(50% - 1.1rem),
+      transparent calc(50% + 1.1rem),
+      var(--paper-line) calc(50% + 1.1rem));
     margin: 3.25rem 0;
   }
   .divider::after {
@@ -109,10 +115,9 @@
     left: 50%;
     top: 50%;
     transform: translate(-50%, -55%);
-    background: var(--paper);
     color: var(--grass);
     font-size: 0.85rem;
-    padding: 0 0.6rem;
+    pointer-events: none;
   }
 
   section > p { max-width: 62ch; }
