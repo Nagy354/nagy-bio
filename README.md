@@ -1,8 +1,8 @@
 # nagy-bio
 
-*Built September 2026*
+*Built September 2026 · updated December 2026*
 
-My personal page: education, internships, final project, personal projects, skills and hobbies, on one page.
+My personal page: education, internships, final project, personal projects, skills and hobbies, on one page. For the projects with pictures, see [my portfolio](https://nagy354.github.io/).
 
 **Live:** https://nagy354.github.io/nagy-bio/
 
@@ -10,18 +10,22 @@ My personal page: education, internships, final project, personal projects, skil
 
 - D4 Computer Engineering Technology, IPB University (2026)
 - IoT and embedded systems, plus full-stack web
-- JLPT N2 (Japanese)
+- Indonesian, English and Japanese (JLPT N2)
 
 ## Projects linked from the page
 
-- [esp32cam-dwell-time-security](https://github.com/Nagy354/esp32cam-dwell-time-security): final project, ESP32-CAM warehouse security with dwell-time filtering and YOLOv8n
+- [ESP32-CAM dwell-time security](https://github.com/Nagy354/esp32cam-dwell-time-security): final project, warehouse security with dwell-time filtering and YOLOv8n
 - [Titip Tokyo](https://titip-tokyo-production.up.railway.app): pre-order web app for Japanese goods
-- [PS4-to-Steam-Screenshot-Tool](https://github.com/Nagy354/PS4-to-Steam-Screenshot-Tool): Python desktop app
-- [personal-workout](https://github.com/Nagy354/personal-workout): workout tracker web app
+- [Kitbeat](https://nagy354.github.io/kitbeat/): virtual drum kit in the browser ([code](https://github.com/Nagy354/kitbeat))
+- [Chartbeat](https://github.com/Nagy354/chartbeat): turns drum MIDIs into Clone Hero charts
+- [WiFi Watchdog](https://github.com/Nagy354/wifi-watchdog): restarts a dead USB Wi-Fi adapter on Windows
+- [PS4-to-Steam Screenshot Tool](https://github.com/Nagy354/ps4-to-steam-screenshot-tool): converts PS4 screenshots for Steam
+- [Sportacus](https://nagy354.github.io/personal-workout/): workout tracker ([code](https://github.com/Nagy354/personal-workout))
+- [Pairwise Ranker](https://nagy354.github.io/pairwise-ranker/): ranks a list two items at a time ([code](https://github.com/Nagy354/pairwise-ranker))
 
 ## Tech
 
-A single `index.html` with hand-written HTML, CSS and a little JavaScript, hosted on GitHub Pages.
+A single `index.html` with plain HTML, CSS and a little JavaScript, hosted on GitHub Pages. Move the mouse to draw on the page.
 
 ## Contact
 

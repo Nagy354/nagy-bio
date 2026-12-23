@@ -1,5 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<title>nagy</title>
+<title>Nagy (Elegan Basyaton Fiihudan)</title>
+<meta name="description" content="About Nagy (Elegan Basyaton Fiihudan): IoT engineer from Depok, Indonesia. Education, internships, projects, skills and hobbies.">
+<link rel="canonical" href="https://nagy354.github.io/nagy-bio/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://nagy354.github.io/nagy-bio/">
+<meta property="og:title" content="Nagy (Elegan Basyaton Fiihudan)">
+<meta property="og:description" content="IoT engineer, and a generalist at heart. Education, internships, projects, skills and hobbies.">
+<meta property="og:image" content="https://nagy354.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa58c%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%280%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%2872%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28144%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28216%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28288%2032%2032%29%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%227%22%20fill%3D%22%23f2c94c%22%20stroke%3D%22%23c9a227%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -239,7 +250,7 @@
 
   .compact-list li {
     display: grid;
-    grid-template-columns: 3.4rem 1fr;
+    grid-template-columns: 3.9rem 1fr;
     gap: 0.7rem;
     color: var(--ink);
   }
@@ -301,6 +312,8 @@
     z-index: 0;
   }
 </style>
+</head>
+<body>
 
 <div class="scene">
 
@@ -313,7 +326,7 @@
   <div class="divider" aria-hidden="true"></div>
 
   <section id="about">
-    <p>I graduated in August 2026 from IPB University's Sekolah Vokasi with a D4 in Computer Engineering Technology (Teknologi Rekayasa Komputer), GPA 3.53.</p>
+    <p>I graduated in August 2026 from IPB University's Sekolah Vokasi with a D4 in Computer Engineering Technology (Teknologi Rekayasa Komputer), GPA 3.53. My work, with pictures, is on <a href="https://nagy354.github.io/">my portfolio</a>.</p>
   </section>
 
   <div class="divider" aria-hidden="true"></div>
@@ -323,20 +336,20 @@
     <div class="entries">
 
       <div class="entry">
-        <time>2025 Feb–Jun</time>
+        <time>2025 Aug–Dec</time>
         <div>
-          <h3 class="entry-title">Linux Engineer Intern</h3>
-          <p class="place">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</p>
-          <p>Set up cloud-based file storage (OwnCloud) and IT asset tracking (Snipe-IT), both on Ubuntu.</p>
+          <h3 class="entry-title">IoT Engineer Intern</h3>
+          <p class="place">PT Synergy Dua Kawan Sejati, South Jakarta</p>
+          <p>Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</p>
         </div>
       </div>
 
       <div class="entry">
-        <time>2025 Aug–Dec</time>
+        <time>2025 Feb–Jun</time>
         <div>
-          <h3 class="entry-title">IoT Engineer Intern</h3>
-          <p class="place">PT. Synergy Dua Kawan Sejati, Jakarta Selatan</p>
-          <p>Built the web dashboard for the company's warehouse security platform: Next.js and Supabase on the frontend, Telegram Bot API for alerting.</p>
+          <h3 class="entry-title">Linux Engineer Intern</h3>
+          <p class="place">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</p>
+          <p>Part of a three-person intern team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</p>
         </div>
       </div>
 
@@ -349,7 +362,7 @@
     <h2 class="section-label">final project</h2>
     <h3 class="entry-title">Dwell-time filtering for warehouse security cameras</h3>
     <p class="place">Implementation of Dwell-Time Logic on an ESP32-CAM for False Alarm Reduction in an Edge-Cloud Based Warehouse Security System</p>
-    <p>Motion sensors alone can't tell a loiterer from someone walking past, so this system adds two more filters before it bothers anyone with a phone notification: an ESP32-CAM has to see continuous presence for 12 seconds before it's worth a second look, and only then does a frame get sent off for object detection.</p>
+    <p>Motion sensors alone can't tell a loiterer from someone walking past, so this system adds two more filters before it bothers anyone with a phone notification: someone has to stay in the area for 12 seconds before the ESP32-CAM takes a photo, and an object detection model has to find a person in it.</p>
 
     <dl class="spec-grid">
       <div>
@@ -384,11 +397,12 @@
     <h2 class="section-label">personal projects</h2>
     <ul class="compact-list">
       <li><span class="year">2026</span><span class="desc"><a href="https://titip-tokyo-production.up.railway.app">Titip Tokyo</a>, a pre-order web app for Japanese goods: Rupiah pricing, cart with down payment, order tracking and an admin dashboard (Next.js, PostgreSQL)</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">PS4-to-Steam Screenshot Tool</a>, a Python desktop app that converts PS4 screenshots for Steam and keeps their original dates</span></li>
+      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/kitbeat/">Kitbeat</a>, a virtual drum kit in the browser that you build yourself: recorded or custom sounds, MIDI kit input, play-along and MIDI recording</span></li>
       <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/chartbeat">Chartbeat</a>, a Python desktop app that turns drum MIDIs into ready-to-play Clone Hero Pro Drums charts with all four difficulties</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/kitbeat/">Kitbeat</a>, a customizable virtual drum kit in the browser with custom samples, MIDI kit input, play-along and MIDI recording</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/wifi-watchdog">WiFi Watchdog</a>, a Windows background service that detects a dead USB Wi-Fi adapter and restarts it automatically</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/personal-workout">Sportacus</a>, an installable workout tracker web app with timers and progress logging</span></li>
+      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/wifi-watchdog">WiFi Watchdog</a>, a Windows background program that detects a dead USB Wi-Fi adapter and restarts it automatically</span></li>
+      <li><span class="year">2025–26</span><span class="desc"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">PS4-to-Steam Screenshot Tool</a>, a Python desktop app that converts PS4 screenshots for Steam and keeps their original dates</span></li>
+      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/personal-workout/">Sportacus</a>, an installable workout tracker web app with timers and progress logging</span></li>
+      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/pairwise-ranker/">Pairwise Ranker</a>, which ranks any list by asking you to pick between two items at a time</span></li>
       <li><span class="year">2026</span><span class="desc">Nagy-Chan, a Discord chatbot in Indonesian (Python, Groq)</span></li>
     </ul>
   </section>
@@ -399,11 +413,11 @@
     <h2 class="section-label">other projects</h2>
     <p class="section-note">group coursework, IPB University</p>
     <ul class="compact-list">
-      <li><span class="year">2023</span><span class="desc">Heartbeat sensor with pulse detection and audible alert</span></li>
-      <li><span class="year">2024</span><span class="desc">SoltharinE, a solar charging station with a sun-tracking panel and IoT monitoring</span></li>
-      <li><span class="year">2024</span><span class="desc">Hallent, an automated pest-repellent sprayer with IoT monitoring</span></li>
-      <li><span class="year">2024</span><span class="desc">Vocational travel agency app, CodeIgniter and Android Studio</span></li>
       <li><span class="year">2025</span><span class="desc">Early fire detection system with a sensor turret and Telegram alerts</span></li>
+      <li><span class="year">2024</span><span class="desc">SoltharinE, a solar charging station with a sun-tracking panel and IoT monitoring</span></li>
+      <li><span class="year">2024</span><span class="desc">Hallent, an automated pesticide sprayer for chili crops with IoT monitoring</span></li>
+      <li><span class="year">2024</span><span class="desc">Vocational travel agency app, CodeIgniter and Android Studio</span></li>
+      <li><span class="year">2023</span><span class="desc">Heartbeat sensor with pulse detection and audible alert</span></li>
     </ul>
   </section>
 
@@ -413,20 +427,24 @@
     <h2 class="section-label">skills &amp; certifications</h2>
     <dl class="tag-groups">
       <div>
-        <dt>networking</dt>
-        <dd>Mikrotik and Cisco routers, network security, CCNAv7: Introduction to Networks (2022), Switching Routing and Wireless Essentials (2023), Enterprise Networking Security and Automation (2024)</dd>
-      </div>
-      <div>
         <dt>hardware &amp; embedded</dt>
-        <dd>Arduino IDE, C++ for microcontrollers, Linux systems administration, Hardware Installation Supervisor (BNSP, 2026)</dd>
+        <dd>ESP32, Arduino, C++ for microcontrollers, sensors, Fusion 360, Linux</dd>
       </div>
       <div>
         <dt>software</dt>
-        <dd>Python, Next.js, Supabase, PostgreSQL, Microsoft Office, Canva</dd>
+        <dd>Python, JavaScript, TypeScript, Next.js, Supabase, PostgreSQL, Git, Microsoft Office, Canva</dd>
+      </div>
+      <div>
+        <dt>networking</dt>
+        <dd>Mikrotik and Cisco routers; CCNAv7 courses: Introduction to Networks (2022), Switching, Routing, and Wireless Essentials (2023), Enterprise Networking, Security, and Automation (2024)</dd>
+      </div>
+      <div>
+        <dt>certifications</dt>
+        <dd>Hardware Installation Supervisor (BNSP, 2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)</dd>
       </div>
       <div>
         <dt>languages</dt>
-        <dd>JLPT N3 (July 2025), JLPT N2 (July 2026)</dd>
+        <dd>Indonesian (native), English, Japanese (JLPT N3 in July 2025, N2 in July 2026)</dd>
       </div>
     </dl>
   </section>
@@ -436,11 +454,12 @@
   <section id="elsewhere">
     <h2 class="section-label">elsewhere</h2>
     <p>I've been a drummer since I was a teenager, and it's pulled in a long tail of related hobbies: ukulele, bass, and cajon on the side, singing, and I'm an avid gamer on top of it all. Past that the list gets a little scattered: reading, drawing, swimming, movies, music, and football.</p>
-    <p>I read manga and watch anime more than I'll admit, my music taste covers pretty much every genre at this point, and on the language side I speak Indonesian and English and just passed the JLPT N2 in Japanese.</p>
+    <p>I read manga and watch anime more than I'll admit, my music taste covers pretty much every genre at this point, and on the language side I speak Indonesian and English, plus Japanese, which I taught myself with two years of daily study.</p>
   </section>
 
   <footer>
     <a href="mailto:elganegan@gmail.com">elganegan@gmail.com</a>
+    <a href="https://nagy354.github.io/">portfolio</a>
     <a href="https://github.com/Nagy354">github</a>
     <a href="https://www.linkedin.com/in/elegan-bf">linkedin</a>
     <span>updated december 2026</span>
@@ -591,3 +610,5 @@
     });
   })();
 </script>
+</body>
+</html>
