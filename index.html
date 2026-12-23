@@ -3,469 +3,184 @@
 <head>
 <meta charset="utf-8">
 <title>Nagy (Elegan Basyaton Fiihudan)</title>
-<meta name="description" content="About Nagy (Elegan Basyaton Fiihudan): IoT engineer from Depok, Indonesia. Education, internships, projects, skills and hobbies.">
+<meta name="description" content="About Nagy (Elegan Basyaton Fiihudan), IoT engineer from Depok, Indonesia, written on a Japanese résumé form. Education, internships, projects, skills and hobbies.">
 <link rel="canonical" href="https://nagy354.github.io/nagy-bio/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://nagy354.github.io/nagy-bio/">
 <meta property="og:title" content="Nagy (Elegan Basyaton Fiihudan)">
-<meta property="og:description" content="IoT engineer, and a generalist at heart. Education, internships, projects, skills and hobbies.">
-<meta property="og:image" content="https://nagy354.github.io/assets/og-image.jpg">
+<meta property="og:description" content="About me, written on a Japanese résumé form. You can draw on it.">
+<meta property="og:image" content="https://nagy354.github.io/nagy-bio/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22%23ffffff%22%20stroke%3D%22%239aa58c%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%280%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%2872%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28144%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28216%2032%2032%29%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2216%22%20rx%3D%229%22%20ry%3D%2214%22%20transform%3D%22rotate%28288%2032%2032%29%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%227%22%20fill%3D%22%23f2c94c%22%20stroke%3D%22%23c9a227%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap" rel="stylesheet">
-
 <style>
-  :root {
-    --paper: #fbfaf4;
-    --paper-line: #e4e2d5;
-    --ink: #1c1e17;
-    --ink-soft: #62695a;
-    --grass: #3f7d3a;
-    --grass-deep: #26491f;
-    --grass-pale: #dde8d2;
-    --font-body: "Noto Serif KR", "Batang", Georgia, serif;
-  }
-
-  /* One committed visual world (Nurture's white-sky-and-meadow palette),
-     so this page does not invert for dark mode -- colors are still
-     declared explicitly rather than left to inherit from the host. */
-
+  /* A rirekisho, the form every job hunter in Japan fills in by hand.
+     Printed parts are green Mincho, everything I wrote is blue-black pen. */
+  @font-face { font-family: Pen; src: url(fonts/pen.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: Pen; font-weight: 600; src: url(fonts/pen-bold.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: Print; src: url(fonts/print.woff2) format("woff2"); font-display: swap; }
+  :root { --ink: #1b2c5c; --form: #25784a; --rule: #63a77f; --seal: #d6331f; }
   * { box-sizing: border-box; }
-
   html { color-scheme: light; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 17px/1.62 Pen, "Klee One", "Comic Neue", cursive; }
+  a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+  a:hover { color: var(--seal); }
+  a:focus-visible { outline: 2px solid var(--seal); outline-offset: 3px; }
+  p { margin: 0; } p + p { margin-top: 8px; }
 
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 16px;
-    line-height: 1.75;
-    -webkit-font-smoothing: antialiased;
+  .form { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 72px; max-width: 1330px; margin: 0 auto; padding: 44px 40px 30px; }
+  .form::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px dashed #cfdcd4; }  /* where the sheet folds */
+  .side { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+  .en, .lb, th, .ttl, .asof, .notes { font-family: Print, "Zen Old Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif; color: var(--form); font-weight: 400; }
+  .en { font-size: 12.5px; margin-left: 7px; }
+  .lb { margin: 0; font-size: 15px; line-height: 1.4; }
+
+  .top { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: -10px; }
+  .ttl { font-size: 36px; line-height: 1.2; letter-spacing: .42em; }
+  .asof { font-size: 14px; } .asof b { font: 17px Pen, cursive; color: var(--ink); }
+
+  .box { border: 2px solid var(--form); }
+  .id { display: grid; grid-template-columns: 1fr 154px; }
+  .id .cells { border-right: 1px solid var(--rule); min-width: 0; }
+  .cell { display: grid; grid-template-columns: 104px 1fr; align-items: center; gap: 10px; padding: 7px 14px; border-top: 1px solid var(--rule); }
+  .cell:first-child { border-top: 0; }
+  .cell.dots { border-top-style: dotted; }
+  .cell .en { display: block; margin: 0; }
+  h1 { margin: 0; font: 400 31px/1.2 Pen, cursive; }
+  .name { position: relative; padding-top: 14px; padding-bottom: 14px; }
+  .photo { padding: 16px 16px 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .photo svg { display: block; width: 120px; height: 160px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; vertical-align: top; padding: 6px 12px 5px; border-top: 1px solid var(--rule); }
+  tr:first-child > * { border-top: 0; }
+  .y { width: 66px; text-align: center; padding-left: 4px; padding-right: 4px; }
+  .m { width: 52px; text-align: center; padding-left: 2px; padding-right: 2px; border-left: 1px dotted var(--rule); border-right: 1px solid var(--rule); }
+  .hd th { vertical-align: middle; font-size: 15px; padding: 5px 12px; border-bottom: 1px solid var(--form); }
+  .hd .y, .hd .m { padding-left: 2px; padding-right: 2px; } .hd .y .en, .hd .m .en { display: block; margin: -3px 0 0; }
+  .mid td:last-child { text-align: center; }
+  .end td:last-child { text-align: right; padding-right: 26px; }
+  td p { font-size: 15.5px; line-height: 1.5; margin: 1px 0 3px; }
+  .side > .box:last-child { flex: 1; display: flex; flex-direction: column; }
+  .blank { flex: 1; border-top: 1px solid var(--rule); background: linear-gradient(90deg, #0000 65px, var(--rule) 65px 66px, #0000 66px), repeating-linear-gradient(#0000 0 39px, var(--rule) 39px 40px); }  /* the rows still left to fill */
+  .free { padding: 9px 16px 13px; } .free .lb { margin-bottom: 4px; }
+  .split { margin: 0; display: grid; grid-template-columns: 116px 1fr; gap: 3px 10px; }
+  .split dt, .split dd { margin: 0; }
+
+  .notes { grid-column: 1 / -1; font-size: 13.5px; line-height: 1.7; margin-top: 26px; }
+  .notes ol { margin: 0; padding: 0; list-style: none; display: inline; } .notes li { display: inline; margin-left: 14px; }
+  @media (hover: none) { .notes { display: none; } }
+  #cursor-canvas { position: absolute; top: 0; left: 0; width: 100%; pointer-events: none; z-index: 0; }
+
+  @media (max-width: 1040px) {
+    .form { grid-template-columns: minmax(0, 1fr); max-width: 720px; gap: 22px; } .form::before, .blank { display: none; } .side > .box:last-child { flex: none; }
   }
-
-  a {
-    color: var(--grass-deep);
-    text-decoration-color: var(--grass-pale);
-    text-underline-offset: 3px;
+  @media (max-width: 560px) {
+    body { font-size: 16px; } .form { padding: 22px 12px 30px; } .ttl { font-size: 28px; }
+    .id { grid-template-columns: 1fr; } .id .cells { border-right: 0; border-top: 1px solid var(--rule); } .photo { order: -1; } .photo svg { width: 96px; height: 128px; }
+    .cell { grid-template-columns: 82px 1fr; padding: 6px 10px; } h1 { font-size: 25px; } .cell:first-child span:last-child { font-size: 14.5px; white-space: nowrap; }
+    td { padding: 6px 8px 5px; } .y { width: 50px; } .m { width: 42px; } .split { grid-template-columns: 1fr; gap: 0; } .split dd { margin-bottom: 7px; }
   }
-  a:hover { text-decoration-color: var(--grass); }
-  a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--grass-deep);
-    outline-offset: 3px;
-  }
-
-  .scene {
-    position: relative;
-    z-index: 1;
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 4.5rem 1.5rem 0;
-  }
-
-  @media (max-width: 480px) {
-    .scene { padding: 3rem 1.25rem 0; }
-  }
-
-  header { text-align: center; }
-
-  .mark {
-    margin: 0 auto 1.2rem;
-    display: block;
-  }
-
-  .eyebrow {
-    font-size: 0.72rem;
-    letter-spacing: 0.32em;
-    text-transform: lowercase;
-    color: var(--ink-soft);
-    margin: 0 0 1.6rem;
-  }
-
-  h1 {
-    font-family: var(--font-body);
-    font-weight: 500;
-    font-size: clamp(1.9rem, 6vw, 2.5rem);
-    letter-spacing: 0.05em;
-    line-height: 1.3;
-    margin: 0 0 1rem;
-    text-wrap: balance;
-    color: var(--ink);
-  }
-
-  .tagline {
-    font-size: 1.02rem;
-    letter-spacing: 0.02em;
-    color: var(--ink-soft);
-    max-width: 32em;
-    margin: 0 auto;
-  }
-
-  .tagline .name {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  /* --- divider: hairline with a small cross, like the sleeve's mark --- */
-  .divider {
-    position: relative;
-    height: 1px;
-    /* the gap in the middle is transparent, so the cursor drawing
-       behind the page shows through instead of being covered */
-    background: linear-gradient(to right,
-      var(--paper-line) calc(50% - 1.1rem),
-      transparent calc(50% - 1.1rem),
-      transparent calc(50% + 1.1rem),
-      var(--paper-line) calc(50% + 1.1rem));
-    margin: 3.25rem 0;
-  }
-  .divider::after {
-    content: "+";
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -55%);
-    color: var(--grass);
-    font-size: 0.85rem;
-    pointer-events: none;
-  }
-
-  section > p { max-width: 62ch; }
-
-  h2.section-label {
-    font-weight: 500;
-    font-size: 0.85rem;
-    letter-spacing: 0.34em;
-    text-transform: lowercase;
-    color: var(--ink);
-    margin: 0 0 0.35rem;
-  }
-
-  .section-note {
-    font-size: 0.85rem;
-    letter-spacing: 0.06em;
-    color: var(--ink-soft);
-    font-style: italic;
-    margin: 0 0 1.4rem;
-  }
-
-  h3.entry-title {
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 600;
-    margin: 0 0 0.2rem;
-    color: var(--ink);
-  }
-
-  .entries {
-    display: flex;
-    flex-direction: column;
-    gap: 1.6rem;
-  }
-
-  .entry {
-    display: grid;
-    grid-template-columns: 6.6rem 1fr;
-    gap: 1.1rem;
-  }
-
-  @media (max-width: 480px) {
-    .entry { grid-template-columns: 1fr; gap: 0.25rem; }
-  }
-
-  .entry time {
-    font-size: 0.8rem;
-    letter-spacing: 0.06em;
-    color: var(--grass-deep);
-    padding-top: 0.2rem;
-    white-space: nowrap;
-  }
-
-  .entry .place {
-    color: var(--ink-soft);
-    font-size: 0.94rem;
-    font-style: italic;
-    margin: 0 0 0.35rem;
-  }
-
-  .entry p:last-child { margin-bottom: 0; }
-
-  .featured {
-    background: #ffffff;
-    border: 1px solid var(--paper-line);
-    padding: 1.9rem 1.9rem 2.1rem;
-  }
-
-  @media (max-width: 480px) {
-    .featured { padding: 1.4rem; }
-  }
-
-  .featured h3.entry-title { font-size: 1.08rem; }
-
-  .spec-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.1rem 2rem;
-    margin: 1.5rem 0;
-    font-size: 0.87rem;
-  }
-
-  @media (max-width: 480px) {
-    .spec-grid { grid-template-columns: 1fr; }
-  }
-
-  .spec-grid dt {
-    letter-spacing: 0.1em;
-    text-transform: lowercase;
-    color: var(--grass-deep);
-    font-size: 0.72rem;
-    margin-bottom: 0.28rem;
-  }
-
-  .spec-grid dd {
-    margin: 0;
-    color: var(--ink);
-    line-height: 1.5;
-  }
-
-  .note {
-    font-size: 0.9rem;
-    color: var(--ink-soft);
-    border-left: 2px solid var(--grass-pale);
-    padding-left: 0.9rem;
-    margin: 1.5rem 0 0;
-  }
-
-  .compact-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-
-  .compact-list li {
-    display: grid;
-    grid-template-columns: 3.9rem 1fr;
-    gap: 0.7rem;
-    color: var(--ink);
-  }
-
-  .compact-list .year {
-    font-size: 0.8rem;
-    letter-spacing: 0.05em;
-    color: var(--grass-deep);
-  }
-
-  @media (max-width: 480px) {
-    .compact-list li { grid-template-columns: 1fr; gap: 0.1rem; }
-  }
-
-  dl.tag-groups { margin: 0; }
-  dl.tag-groups > div { margin-bottom: 1.2rem; }
-  dl.tag-groups > div:last-child { margin-bottom: 0; }
-
-  dl.tag-groups dt {
-    font-size: 0.78rem;
-    letter-spacing: 0.15em;
-    text-transform: lowercase;
-    color: var(--grass-deep);
-    margin-bottom: 0.4rem;
-  }
-
-  dl.tag-groups dd {
-    margin: 0;
-    color: var(--ink);
-    max-width: 62ch;
-  }
-
-  footer {
-    position: relative;
-    z-index: 1;
-    margin-top: 3.5rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    font-size: 0.82rem;
-    letter-spacing: 0.06em;
-    color: var(--ink-soft);
-    padding-bottom: 2.5rem;
-  }
-
-  footer a { color: var(--grass-deep); }
-  footer a:hover { color: var(--ink); }
-
-  strong { font-weight: 600; }
-
-  #cursor-canvas {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    pointer-events: none;
-    z-index: 0;
-  }
+  @media print { .form { padding: 0; gap: 0 28px; max-width: none; } body { font-size: 10.5pt; } #cursor-canvas, .notes { display: none; } @page { size: A3 landscape; margin: 12mm; } }
 </style>
 </head>
 <body>
 
-<div class="scene">
+<main class="form">
+<div class="side">
+  <div class="top"><span class="ttl" lang="ja">履歴書</span><span class="asof"><b>2026</b> <span lang="ja">年</span> <b>12</b> <span lang="ja">月 現在</span></span></div>
 
-  <header>
-    <p class="eyebrow">depok, west java, indonesia</p>
-    <h1>elegan basyaton fiihudan</h1>
-    <p class="tagline">Goes by <span class="name">Nagy</span> online. IoT engineer, and a generalist at heart.</p>
-  </header>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="about">
-    <p>I graduated in August 2026 from IPB University's Sekolah Vokasi with a D4 in Computer Engineering Technology (Teknologi Rekayasa Komputer), GPA 3.53. My work, with pictures, is on <a href="https://nagy354.github.io/">my portfolio</a>.</p>
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="experience">
-    <h2 class="section-label">experience</h2>
-    <div class="entries">
-
-      <div class="entry">
-        <time>2025 Aug–Dec</time>
-        <div>
-          <h3 class="entry-title">IoT Engineer Intern</h3>
-          <p class="place">PT Synergy Dua Kawan Sejati, South Jakarta</p>
-          <p>Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</p>
-        </div>
-      </div>
-
-      <div class="entry">
-        <time>2025 Feb–Jun</time>
-        <div>
-          <h3 class="entry-title">Linux Engineer Intern</h3>
-          <p class="place">Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor</p>
-          <p>Part of a three-person intern team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</p>
-        </div>
-      </div>
-
+  <section class="box id">
+    <div class="cells">
+      <div class="cell"><span class="lb" lang="ja">ふりがな</span><span lang="ja">エレガン・バシャトン・フィフダン</span></div>
+      <div class="cell dots name"><span class="lb"><span lang="ja">氏名</span><span class="en">name</span></span><h1>Elegan Basyaton Fiihudan</h1></div>
+      <div class="cell"><span class="lb"><span lang="ja">通称</span><span class="en">goes by</span></span><span>Nagy</span></div>
+      <div class="cell"><span class="lb"><span lang="ja">現住所</span><span class="en">address</span></span><span>Depok, West Java, Indonesia</span></div>
+      <div class="cell"><span class="lb"><span lang="ja">連絡先</span><span class="en">contact</span></span><span><a href="mailto:elganegan@gmail.com">elganegan@gmail.com</a><br><a href="https://nagy354.github.io/">My portfolio</a>, <a href="https://github.com/Nagy354">GitHub</a> and <a href="https://www.linkedin.com/in/elegan-bf">LinkedIn</a></span></div>
+    </div>
+    <div class="photo">
+      <svg viewBox="0 0 120 160" role="img" aria-label="A passport photo of a daisy"><path fill="#a9d8ea" d="M0 0h120v160H0z"/><path d="M60 78c3 26 2 52-2 84" fill="none" stroke="#4d8f43" stroke-width="5"/><path d="M61 128c14-3 25-12 29-26-15 1-26 9-29 26zM59 142c-12-2-22-9-27-21 14 0 24 7 27 21z" fill="#5fa24f"/><g fill="#fff" stroke="#c7d3cf" stroke-width="1"><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(0 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(40 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(80 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(120 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(160 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(200 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(240 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(280 60 66)"/><ellipse cx="60" cy="39" rx="11.5" ry="23" transform="rotate(320 60 66)"/></g><circle cx="60" cy="66" r="12.5" fill="#f3c62f" stroke="#cf9d14"/><path d="M.5.5h119v159H.5z" fill="none" stroke="#9aa" /></svg>
     </div>
   </section>
 
-  <div class="divider" aria-hidden="true"></div>
+  <section class="box" id="experience"><table>
+    <tr class="hd"><th class="y"><span lang="ja">年</span><span class="en">year</span></th><th class="m"><span lang="ja">月</span><span class="en">month</span></th><th><span lang="ja">学歴・職歴</span><span class="en">education and work</span></th></tr>
+    <tr class="mid"><td class="y"></td><td class="m"></td><td><span lang="ja">学歴</span> <span class="h">Education</span></td></tr>
+    <tr><td class="y">2022</td><td class="m">7</td><td>Started at IPB University, Sekolah Vokasi: a D4 in Computer Engineering Technology (Teknologi Rekayasa Komputer)</td></tr>
+    <tr><td class="y">2026</td><td class="m">8</td><td>Graduated cum laude, GPA 3.53 out of 4.00</td></tr>
+    <tr class="mid"><td class="y"></td><td class="m"></td><td><span lang="ja">職歴</span> <span class="h">Work</span></td></tr>
+    <tr><td class="y">2025</td><td class="m">2</td><td>Linux Engineer Intern at Balai Besar Perakitan dan Modernisasi Pascapanen Pertanian, Bogor, until June<p>Part of a three-person team that built a Linux server. I set up Munin to monitor the server and network traffic, and installed OwnCloud for file storage.</p></td></tr>
+    <tr><td class="y">2025</td><td class="m">8</td><td>IoT Engineer Intern at PT Synergy Dua Kawan Sejati, South Jakarta, until December<p>Built the security module of the company's IoT monitoring dashboard (Next.js, Supabase), with real-time data and Telegram alerts.</p></td></tr>
+    <tr class="end"><td class="y"></td><td class="m"></td><td><span lang="ja">以上</span></td></tr>
+  </table></section>
 
-  <section id="project" class="featured">
-    <h2 class="section-label">final project</h2>
-    <h3 class="entry-title">Dwell-time filtering for warehouse security cameras</h3>
-    <p class="place">Implementation of Dwell-Time Logic on an ESP32-CAM for False Alarm Reduction in an Edge-Cloud Based Warehouse Security System</p>
-    <p>Motion sensors alone can't tell a loiterer from someone walking past, so this system adds two more filters before it bothers anyone with a phone notification: someone has to stay in the area for 12 seconds before the ESP32-CAM takes a photo, and an object detection model has to find a person in it.</p>
-
-    <dl class="spec-grid">
-      <div>
-        <dt>architecture</dt>
-        <dd>PIR sensor → dwell timer (ESP32-CAM) → YOLOv8n inference (DigitalOcean)</dd>
-      </div>
-      <div>
-        <dt>dwell threshold</dt>
-        <dd>12 seconds of continuous presence</dd>
-      </div>
-      <div>
-        <dt>accuracy</dt>
-        <dd>75.8% overall (72 of 95 trials)</dd>
-      </div>
-      <div>
-        <dt>false-positive rejection</dt>
-        <dd>0 false alarms in 50 non-loitering trials (the PIR fired 71 times)</dd>
-      </div>
-      <div>
-        <dt>cloud stack</dt>
-        <dd>Supabase, Next.js on Vercel, Telegram Bot API</dd>
-      </div>
-    </dl>
-
-    <p><a href="https://github.com/Nagy354/esp32cam-dwell-time-security">source code, photos and full results on GitHub →</a></p>
-
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="personal">
-    <h2 class="section-label">personal projects</h2>
-    <ul class="compact-list">
-      <li><span class="year">2026</span><span class="desc"><a href="https://titip-tokyo-production.up.railway.app">Titip Tokyo</a>, a pre-order web app for Japanese goods: Rupiah pricing, cart with down payment, order tracking and an admin dashboard (Next.js, PostgreSQL)</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/kitbeat/">Kitbeat</a>, a virtual drum kit in the browser that you build yourself: recorded or custom sounds, MIDI kit input, play-along and MIDI recording</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/chartbeat">Chartbeat</a>, a Python desktop app that turns drum MIDIs into ready-to-play Clone Hero Pro Drums charts with all four difficulties</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://github.com/Nagy354/wifi-watchdog">WiFi Watchdog</a>, a Windows background program that detects a dead USB Wi-Fi adapter and restarts it automatically</span></li>
-      <li><span class="year">2025–26</span><span class="desc"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">PS4-to-Steam Screenshot Tool</a>, a Python desktop app that converts PS4 screenshots for Steam and keeps their original dates</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/personal-workout/">Sportacus</a>, an installable workout tracker web app with timers and progress logging</span></li>
-      <li><span class="year">2026</span><span class="desc"><a href="https://nagy354.github.io/pairwise-ranker/">Pairwise Ranker</a>, which ranks any list by asking you to pick between two items at a time</span></li>
-      <li><span class="year">2026</span><span class="desc">Nagy-Chan, a Discord chatbot in Indonesian (Python, Groq)</span></li>
-    </ul>
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="projects">
-    <h2 class="section-label">other projects</h2>
-    <p class="section-note">group coursework, IPB University</p>
-    <ul class="compact-list">
-      <li><span class="year">2025</span><span class="desc">Early fire detection system with a sensor turret and Telegram alerts</span></li>
-      <li><span class="year">2024</span><span class="desc">SoltharinE, a solar charging station with a sun-tracking panel and IoT monitoring</span></li>
-      <li><span class="year">2024</span><span class="desc">Hallent, an automated pesticide sprayer for chili crops with IoT monitoring</span></li>
-      <li><span class="year">2024</span><span class="desc">Vocational travel agency app, CodeIgniter and Android Studio</span></li>
-      <li><span class="year">2023</span><span class="desc">Heartbeat sensor with pulse detection and audible alert</span></li>
-    </ul>
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="skills">
-    <h2 class="section-label">skills &amp; certifications</h2>
-    <dl class="tag-groups">
-      <div>
-        <dt>hardware &amp; embedded</dt>
-        <dd>ESP32, Arduino, C++ for microcontrollers, sensors, Fusion 360, Linux</dd>
-      </div>
-      <div>
-        <dt>software</dt>
-        <dd>Python, JavaScript, TypeScript, Next.js, Supabase, PostgreSQL, Git, Microsoft Office, Canva</dd>
-      </div>
-      <div>
-        <dt>networking</dt>
-        <dd>Mikrotik and Cisco routers; CCNAv7 courses: Introduction to Networks (2022), Switching, Routing, and Wireless Essentials (2023), Enterprise Networking, Security, and Automation (2024)</dd>
-      </div>
-      <div>
-        <dt>certifications</dt>
-        <dd>Hardware Installation Supervisor (BNSP, 2026); Kaggle Learn: Intro to Deep Learning, Computer Vision (2026)</dd>
-      </div>
-      <div>
-        <dt>languages</dt>
-        <dd>Indonesian (native), English, Japanese (JLPT N3 in July 2025, N2 in July 2026)</dd>
-      </div>
-    </dl>
-  </section>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="elsewhere">
-    <h2 class="section-label">elsewhere</h2>
-    <p>I've been a drummer since I was a teenager, and it's pulled in a long tail of related hobbies: ukulele, bass, and cajon on the side, singing, and I'm an avid gamer on top of it all. Past that the list gets a little scattered: reading, drawing, swimming, movies, music, and football.</p>
-    <p>I read manga and watch anime more than I'll admit, my music taste covers pretty much every genre at this point, and on the language side I speak Indonesian and English, plus Japanese, which I taught myself with two years of daily study.</p>
-  </section>
-
-  <footer>
-    <a href="mailto:elganegan@gmail.com">elganegan@gmail.com</a>
-    <a href="https://nagy354.github.io/">portfolio</a>
-    <a href="https://github.com/Nagy354">github</a>
-    <a href="https://www.linkedin.com/in/elegan-bf">linkedin</a>
-    <span>updated december 2026</span>
-  </footer>
-
+  <section class="box" id="personal"><table>
+    <tr class="hd"><th class="y"><span lang="ja">年</span><span class="en">year</span></th><th style="border-left:1px solid var(--rule)"><span lang="ja">自主制作</span><span class="en">things I made on my own</span></th></tr>
+    <tr><td class="y">2025</td><td style="border-left:1px solid var(--rule)"><a href="https://github.com/Nagy354/ps4-to-steam-screenshot-tool">PS4-to-Steam Screenshot Tool</a> converts PS4 screenshots for Steam and keeps their original dates (Python, finished in 2026)</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://nagy354.github.io/personal-workout/">Sportacus</a>, a workout tracker you can install on your phone</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)">Nagy-Chan, a Discord chatbot that speaks Indonesian (Python, Groq)</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://titip-tokyo-production.up.railway.app">Titip Tokyo</a>, a pre-order shop for Japanese goods, with prices in Rupiah, a down payment and order tracking (Next.js, PostgreSQL)</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://github.com/Nagy354/chartbeat">Chartbeat</a> turns drum MIDIs into Clone Hero charts in all four difficulties (Python)</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://nagy354.github.io/kitbeat/">Kitbeat</a>, a drum kit in the browser that you arrange yourself</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://github.com/Nagy354/wifi-watchdog">WiFi Watchdog</a> notices when a USB Wi-Fi adapter dies and restarts it (PowerShell)</td></tr>
+    <tr><td class="y">2026</td><td style="border-left:1px solid var(--rule)"><a href="https://nagy354.github.io/pairwise-ranker/">Pairwise Ranker</a> ranks any list by asking about two items at a time</td></tr>
+  </table><div class="blank"></div></section>
 </div>
+
+<div class="side">
+  <section class="box" id="licences"><table>
+    <tr class="hd"><th class="y"><span lang="ja">年</span><span class="en">year</span></th><th class="m"><span lang="ja">月</span><span class="en">month</span></th><th><span lang="ja">免許・資格</span><span class="en">licences and certificates</span></th></tr>
+    <tr><td class="y">2022</td><td class="m"></td><td>CCNAv7: Introduction to Networks (course)</td></tr>
+    <tr><td class="y">2023</td><td class="m"></td><td>CCNAv7: Switching, Routing, and Wireless Essentials (course)</td></tr>
+    <tr><td class="y">2024</td><td class="m"></td><td>CCNAv7: Enterprise Networking, Security, and Automation (course)</td></tr>
+    <tr><td class="y">2025</td><td class="m">7</td><td>Japanese-Language Proficiency Test, N3</td></tr>
+    <tr><td class="y">2026</td><td class="m">7</td><td>Japanese-Language Proficiency Test, N2</td></tr>
+    <tr><td class="y">2026</td><td class="m">10</td><td>Hardware Installation Supervisor, BNSP</td></tr>
+    <tr><td class="y">2026</td><td class="m">12</td><td>Kaggle Learn: Intro to Deep Learning, Computer Vision</td></tr>
+  </table></section>
+
+  <section class="box free" id="project">
+    <h2 class="lb"><span lang="ja">卒業研究</span><span class="en">final project</span></h2>
+    <p>A warehouse camera that waits before it calls anyone. A motion sensor alone can't tell someone hanging around from someone walking past, so a person has to stay for 12 seconds before the ESP32-CAM takes a photo, and an AI model has to find a person in it before Telegram rings.</p>
+    <p>I tested it 95 times and it got 72 right (75.8%). In the 50 tests where nobody stayed, the motion sensor fired 71 times and it raised no false alarm at all. Its weak spot is the dark. <a href="https://github.com/Nagy354/esp32cam-dwell-time-security">The code, photos and full results are on GitHub</a>.</p>
+  </section>
+
+  <section class="box" id="projects"><table>
+    <tr class="hd"><th class="y"><span lang="ja">年</span><span class="en">year</span></th><th style="border-left:1px solid var(--rule)"><span lang="ja">共同制作</span><span class="en">made in a group at university</span></th></tr>
+    <tr><td class="y">2023</td><td style="border-left:1px solid var(--rule)">A heartbeat sensor with pulse detection and an audible alert</td></tr>
+    <tr><td class="y">2024</td><td style="border-left:1px solid var(--rule)">A travel agency app and website (CodeIgniter, Android Studio)</td></tr>
+    <tr><td class="y">2024</td><td style="border-left:1px solid var(--rule)">Hallent, an automatic pesticide sprayer for chili plants</td></tr>
+    <tr><td class="y">2024</td><td style="border-left:1px solid var(--rule)">SoltharinE, a solar charging station whose panel follows the sun</td></tr>
+    <tr><td class="y">2025</td><td style="border-left:1px solid var(--rule)">A fire detector with a sensor turret and Telegram alerts</td></tr>
+  </table></section>
+
+  <section class="box free" id="skills">
+    <h2 class="lb"><span lang="ja">技術・語学</span><span class="en">skills and languages</span></h2>
+    <dl class="split">
+      <dt>Hardware</dt><dd>ESP32, Arduino, C++ for microcontrollers, sensors, Fusion 360</dd>
+      <dt>Software</dt><dd>Python, JavaScript, TypeScript, Next.js, Supabase, PostgreSQL, Git, Microsoft Office, Canva</dd>
+      <dt>Networks</dt><dd>Mikrotik and Cisco routers, Linux servers</dd>
+      <dt>Languages</dt><dd>Indonesian (native), English, Japanese (N2)</dd>
+    </dl>
+  </section>
+
+  <section class="box free" id="elsewhere">
+    <h2 class="lb"><span lang="ja">趣味・特技</span><span class="en">hobbies and talents</span></h2>
+    <p>I've been a drummer since I was a teenager, and that pulled in ukulele, bass, cajon and singing. I play a lot of games. After that the list gets scattered: reading, drawing, swimming, movies and football.</p>
+    <p>I read manga and watch anime more than I'll admit, and my music taste covers pretty much every genre. I taught myself Japanese with two years of daily study.</p>
+  </section>
+
+  <section class="box free" id="wishes">
+    <h2 class="lb"><span lang="ja">本人希望記入欄</span><span class="en">requests</span></h2>
+    <p>I'm looking for a job as a software, embedded or IoT engineer. Write to me in English, Indonesian or Japanese.</p>
+  </section>
+</div>
+
+<div class="notes"><span lang="ja">記入上の注意</span><span class="en">notes for filling in this form</span><ol><li>1. Your mouse is a pen. Move it to draw on the page.</li><li>2. Rest it for three seconds and the pen wanders off on its own.</li></ol></div>
+</main>
 
 <canvas id="cursor-canvas" aria-hidden="true"></canvas>
 
@@ -487,8 +202,8 @@
       canvas.height = Math.max(document.documentElement.scrollHeight, window.innerHeight);
       ctx.lineCap = 'butt';
       ctx.lineJoin = 'miter';
-      ctx.lineWidth = 1.3;
-      var ink = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#1c1e17';
+      ctx.lineWidth = 1.5;
+      var ink = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#1b2c5c';
       ctx.strokeStyle = ink;
       ctx.globalAlpha = 0.8;
     }
@@ -548,6 +263,7 @@
 
     function scheduleIdle() {
       clearTimeout(idleTimer);
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       idleTimer = setTimeout(function () {
         if (lastX === null || lastY === null) return;
         isAuto = true;
