@@ -75,6 +75,7 @@
   @media (hover: none) { .notes { display: none; } }
   #cursor-canvas { position: absolute; top: 0; left: 0; width: 100%; pointer-events: none; z-index: 0; }
 
+  @media (max-width: 1300px) { .cell:first-child span:last-child { font-size: 14.5px; } }
   @media (max-width: 1040px) {
     .form { grid-template-columns: minmax(0, 1fr); max-width: 720px; gap: 22px; } .form::before, .blank { display: none; } .side > .box:last-child { flex: none; }
   }
@@ -84,6 +85,7 @@
     .cell { grid-template-columns: 82px 1fr; padding: 6px 10px; } h1 { font-size: 25px; } .cell:first-child span:last-child { font-size: 14.5px; white-space: nowrap; }
     td { padding: 6px 8px 5px; } .y { width: 50px; } .m { width: 42px; } .split { grid-template-columns: 1fr; gap: 0; } .split dd { margin-bottom: 7px; }
   }
+  @media (max-width: 350px) { .cell:first-child span:last-child { white-space: normal; } }
   @media print { .form { padding: 0; gap: 0 28px; max-width: none; } body { font-size: 10.5pt; } #cursor-canvas, .notes { display: none; } @page { size: A3 landscape; margin: 12mm; } }
 </style>
 </head>
